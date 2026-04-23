@@ -1,0 +1,6 @@
+{
+  "name": "Grid Optimizer",
+  "description": "Enterprise-grade real-time energy and water consumption dashboard with AI efficiency insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Analysis", "Real-time Monitoring", "Resource Optimization"]
+}
